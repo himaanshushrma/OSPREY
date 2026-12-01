@@ -2,7 +2,7 @@
 
 **Operational Swarm Platform for Reconnaissance, Exploration & Yield**
 
-An 8-drone search-and-rescue swarm in Unity 6 that plans its own routes, maps the world as it flies, survives losing drones, manages its batteries, sees with a YOLOv8 model trained on its own synthetic data, and takes orders in plain English from an LLM agent or from ROS 2.
+An 8-drone search-and-rescue simulator in Unity 6 with route planning, shared mapping, drone-failure handling and battery-aware missions. It includes a YOLOv8 training and inference pipeline using synthetic data, a Claude mission agent for natural-language commands, and a ROS 2 bridge.
 
 ![Unity](https://img.shields.io/badge/Unity-6-black)
 ![C#](https://img.shields.io/badge/C%23-.NET-purple)

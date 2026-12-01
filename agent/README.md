@@ -27,9 +27,9 @@ mission> patrol a 40 m square north of here in Diamond formation at 10 m, then c
 The agent observes the swarm (`get_swarm_state`), acts (`set_formation`, `set_spacing`,
 `set_altitude`, `set_waypoints`, `start_mission`, `cancel_mission`) and monitors progress
 (`wait_for_mission`) so it can run multi-phase plans. When a tool fails, the error
-message is sent back to the model, and it corrects itself. Unity checks every command
-(altitude 2–40 m, spacing 1.5–15 m, max 20 waypoints, ±500 m), so the LLM can't send
-the swarm anywhere unsafe.
+message is sent back to the model so it can revise the command. Unity validates
+command parameters (altitude 2–40 m, spacing 1.5–15 m, max 20 waypoints, ±500 m)
+and rejects commands outside those limits.
 
 ## Setup
 

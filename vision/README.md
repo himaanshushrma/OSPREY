@@ -33,7 +33,7 @@ The last line should print `True` and your GPU's name.
 python vision\train_yolo.py
 ```
 
-Training saves `vision\models\osprey_yolov8n.pt` and an `.onnx` copy, and prints mAP50 for each class. Put these numbers in your résumé and slides; they are your real results.
+Training saves `vision\models\osprey_yolov8n.pt` and an `.onnx` copy, and prints mAP50 for each class. These metrics describe the model from that training run.
 
 ## 4. Fly with it
 
